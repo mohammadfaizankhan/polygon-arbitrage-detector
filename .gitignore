@@ -1,0 +1,23 @@
+# Rust
+/target/
+Cargo.lock
+
+# Database
+*.db
+*.sqlite
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
